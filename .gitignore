@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+Thumbs.db
+screen-state.json
+outputs/
+*.blend*
+*.glb
+*.mp4
+*.mov
+*.npz
+*.npy
+*.exe

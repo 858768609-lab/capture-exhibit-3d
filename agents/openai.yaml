@@ -1,0 +1,4 @@
+interface:
+  display_name: "实拍展件三维重建"
+  short_description: "从多角度实拍重建单件藏品，烘焙固定纹理并核验可编辑模型和网页环看"
+  default_prompt: "用 $capture-exhibit-3d 按已认可的样件做这件藏品，给我可编辑模型、网页和实拍对照。"
