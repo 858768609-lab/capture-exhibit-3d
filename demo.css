@@ -1,0 +1,67 @@
+:root{--paper:#f4f0e6;--sheet:#fcfaf5;--accent:#903a20}
+header{display:grid;grid-template-columns:1fr auto 1fr;height:70px}
+.museum span{font:14px var(--sans);border-left:1px solid var(--line);margin-left:18px;padding-left:18px;letter-spacing:.08em;color:var(--mute)}
+nav{display:flex;align-items:stretch;height:100%;gap:12px}
+nav a,.git,.proof,.more{display:inline-flex;align-items:center;min-height:44px;transition:color .15s, background .15s}
+nav a{justify-content:center;padding:0 16px;min-width:64px;font-size:16px;border-bottom:3px solid transparent}
+nav a[aria-current]{border-color:var(--accent);color:var(--accent);font-weight:600}
+a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+.git{justify-self:end;font-weight:600}
+.workspace{display:grid;grid-template-columns:minmax(0,1fr) clamp(350px,33vw,520px);height:calc(100% - 70px)}
+.titlebar{align-items:center;gap:8px;padding-top:26px}
+.titlebar h1{font-size:clamp(30px,3.25vw,52px);font-weight:600}
+.serial,.eyebrow{font:600 13px/1.5 var(--sans);color:var(--accent);letter-spacing:.055em;font-variant-numeric:tabular-nums;margin-bottom:8px}
+.download{font-size:15px;justify-content:center;min-width:88px;background:var(--sheet)}
+.download[aria-pressed=true]{background:var(--ink);color:var(--sheet)}
+.study{padding:clamp(20px,3.6vh,48px) clamp(24px,3vw,48px);border:0;border-left:1px solid var(--line);display:block;overflow-y:auto}
+.study h2{font:600 clamp(25px,2.2vw,36px)/1.35 var(--serif);margin:0}
+.study p{margin:10px 0 14px;line-height:1.8;color:#5e5145;font-size:15px}
+.tabs{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-bottom:1px solid var(--line);margin-bottom:14px}
+.tabs button{font-size:15px}
+.tabs button[aria-pressed=true]:after{left:0;right:0;bottom:-1px}
+.detail{aspect-ratio:1.23;background:#ebe5da;overflow:hidden;position:relative}
+.detail img{position:absolute;width:303%;height:auto;top:50%;left:-.4%;transform:translateY(-50%)}
+.detail video{width:100%;height:100%;object-fit:contain;position:absolute;inset:0;background:#211b17}
+.proof,.more{color:var(--accent);font-size:14px}
+.record{border-top:1px solid var(--line);padding-top:18px;margin-top:10px}
+.record b{font-size:16px}.record p{margin-bottom:4px}
+.stage .still{mix-blend-mode:normal;padding:1.5% 4%}
+#stage .exhibit-views{top:22px;left:42px}
+.tool .reset{min-width:56px}
+@media(max-width:1050px){
+ header{padding:0 24px}.titlebar{padding:20px 24px 0}footer{margin:0 24px}
+ .workspace{grid-template-columns:minmax(0,1fr) 330px}
+ #stage .exhibit-views{left:22px;gap:5px}#stage .exhibit-views button{padding:4px 8px;min-width:50px;font-size:14px}
+ .gesture{max-width:145px}
+}
+@media(max-width:920px){
+ #stage .exhibit-views{top:0;display:flex;left:0;right:0;justify-content:center}
+ #stage{margin-top:56px;height:calc(100% - 56px);overflow:visible}
+ #stage .exhibit-views{top:-46px}
+ .titlebar h1{font-size:30px}.museum span{display:none}
+}
+@media(max-width:760px){
+ body{overflow:auto;height:auto}
+ header{height:58px;padding:0 16px;gap:6px}
+ .museum{font-size:21px}nav{gap:4px}nav a{min-width:48px;font-size:14px;padding:0 6px}
+ .git{font-size:13px}.workspace{height:auto;display:block}
+ .workspace main{height:calc(100svh - 58px);min-height:510px;max-height:840px}
+ .titlebar{display:flex;align-items:center;padding:18px 16px 0}
+ .titlebar h1{font-size:clamp(24px,7vw,32px)}
+ .serial{font-size:11px;letter-spacing:0;margin-bottom:5px}
+ .download{min-width:68px;padding:4px 10px;font-size:13px}
+ .study{border:0;border-top:1px solid var(--line);padding:26px 20px 36px}
+ footer{justify-content:space-between;flex-wrap:nowrap;min-height:62px;gap:6px;margin:0 14px}
+ .gesture{font-size:12px;max-width:142px;flex:auto}
+ .tool{flex-wrap:nowrap;margin:0;gap:4px}.tool button{min-width:44px}
+ .tool button.symbol{font-size:21px}.tool .reset{min-width:44px}
+ .traceStatus{font-size:10px}
+}
+.jump{display:none}
+@media(max-width:760px){
+ .jump{display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:13px;white-space:nowrap}
+ .back{float:right}
+ footer .gesture{font-size:11px;max-width:90px;line-height:1.5}
+ .study:after{display:block;content:"";clear:both}
+}
+@media(max-width:374px){footer .gesture{display:none}}
