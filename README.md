@@ -6,6 +6,14 @@ A Codex skill and local tools for checking 3D exhibits against held-out photos, 
 
 [技能说明](SKILL.md) · [选帧方法](references/video-keyframes.md) · [输入格式与完整命令](references/review.md) · [木雕复核案例](references/wood-cases.md)
 
+## 雷击木实拍案例
+
+[**旋转 10 号 · 焦顶大分叉木**](https://858768609-lab.github.io/capture-exhibit-3d/)　 ·　[**旋转 12 号 · 弧身多枝木**](https://858768609-lab.github.io/capture-exhibit-3d/12.html)　 ·　[查看同倍率对照与核验记录](examples/wood/)
+
+<a href="https://858768609-lab.github.io/capture-exhibit-3d/"><img src="examples/wood/10.jpg" width="40%" alt="10 号焦顶大分叉木，打开三维展示"></a> <a href="https://858768609-lab.github.io/capture-exhibit-3d/12.html"><img src="examples/wood/12.jpg" width="40%" alt="12 号弧身多枝木，打开三维展示"></a>
+
+试着把 10 号转到侧面，看弯枝锯口的走向。切换灰模，再对照原片，看看哪些裂纹主要靠贴图呈现。12 号可以沿着弧背的长槽找孔眼。两件都能在浏览器里直接查看，单件模型约 18–19 MB。
+
 ## 安装与调用
 
 把仓库克隆到个人技能目录。如果已经装过同名技能，请先对比两个版本，保留自己的案例和配置。
@@ -62,4 +70,4 @@ python tests/smoke.py --blender blender
 
 ## 许可
 
-本仓库原创部分采用 [MIT 许可证](LICENSE)。离线查看器中的第三方组件保留[各自的许可与署名](THIRD_PARTY_NOTICES.txt)。仓库不含原始视频、真实藏品模型或私人项目记录。
+技能文档与原创代码采用 [MIT 许可证](LICENSE)。离线查看器中的第三方组件保留[各自的许可与署名](THIRD_PARTY_NOTICES.txt)。[公开案例](examples/wood/)及 gh-pages 分支中的展件图像、视频、模型和纹理仅供展示和个人查看，不在代码的 MIT 授权范围内。完整拍摄素材与可编辑工程未公开。
